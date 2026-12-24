@@ -89,6 +89,8 @@ Software that handles backup and high availability of information, independent f
 ## S3 compatible file servers
 File servers that expose S3 compatible APIs
 
+* [RustFS](https://github.com/rustfs/rustfs) - High-performance, S3-compatible distributed object storage system written in Rust.
+
 * [MinIO](https://min.io/) - A high performance, distributed object storage server, designed for large-scale data infrastructure. It is an ideal S3-compatible replacement for Hadoop HDFS and scale out NAS for machine learning and other big data workloads.
 
 * [Ceph file system](https://ceph.com/ceph-storage/file-system/) - Ceph’s file system runs on top of the same object storage system that provides object storage and block device interfaces. The Ceph metadata server cluster provides a service that maps the directories and file names of the file system to objects stored within RADOS clusters. The metadata server cluster can expand or contract, and it can rebalance the file system dynamically to distribute data evenly among cluster hosts. This ensures high performance and prevents heavy loads on specific hosts within the cluster.
