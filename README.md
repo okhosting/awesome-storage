@@ -85,6 +85,7 @@ Software that handles backup and high availability of information, independent f
 * [Backup Anything](https://github.com/gui-text/backup-anything) - Backup Anything are 100% open-source scripts for creating backup of databases and cloud buckets. Can be used on CI/CD or local.
 
 * [nodh](https://github.com/uttam-gelot/nodh) - Plain-file incremental backup CLI and desktop app written in Rust with BLAKE3 verification, S3-compatible storage support, and an offline SQLite catalog with tags and notes so unplugged drives remain searchable.
+* [raid-capacity-check-action](https://github.com/blureshot/raid-capacity-check-action) - GitHub Action that checks usable RAID capacity, free space targets and disk failure tolerance.
 
 ## S3 compatible file servers
 File servers that expose S3 compatible APIs
